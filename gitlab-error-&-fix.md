@@ -13,3 +13,12 @@
 ==============================
 
 Then git add and git commit and git push origin master
+
+
+3. How to revert the latest n-commit
+
+Clean way which I found useful
+
+git revert --no-commit HEAD~3..
+
+This command reverts last 3 commits with only one commit.
