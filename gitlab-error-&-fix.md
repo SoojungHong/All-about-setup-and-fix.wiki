@@ -3,6 +3,7 @@
 
 
 2. How to create .gitignore file 
+
 ======== In Windows ==========
 
     Open Notepad.
