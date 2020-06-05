@@ -19,6 +19,6 @@ Then git add and git commit and git push origin master
 
 Clean way which I found useful
 
-git revert --no-commit HEAD~3..
+> git revert --no-commit HEAD~3..
 
 This command reverts last 3 commits with only one commit.
