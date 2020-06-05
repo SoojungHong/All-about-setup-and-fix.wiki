@@ -1,8 +1,8 @@
-# 1. How to check the remote URL of git repository
+##1. How to check the remote URL of git repository
 > git remote show origin 
 
 
-# 2. How to create .gitignore file 
+##2. How to create .gitignore file 
 
 ======== In Windows ==========
 
@@ -15,7 +15,7 @@
 Then git add and git commit and git push origin master
 
 
-# 3. How to revert the latest n-commit
+##3. How to revert the latest n-commit
 
 Clean way which I found useful
 
