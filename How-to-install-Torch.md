@@ -1,7 +1,7 @@
 If 'pip install torch' doesn't work or give any errors. Then please follow the command in this page. 
 And example command is like this from this page. 
 
-pip install torch===1.5.1 torchvision===0.6.1 -f https://download.pytorch.org/whl/torch_stable.html
+> pip install torch===1.5.1 torchvision===0.6.1 -f https://download.pytorch.org/whl/torch_stable.html
 
 https://pytorch.org/get-started/locally/
 
