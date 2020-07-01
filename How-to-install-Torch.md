@@ -1,5 +1,7 @@
 If 'pip install torch' doesn't work or give any errors. Then please follow the command in this page. 
-And example command is like this from this page. 
+And example command is like this from this page.
+
+(important) always uninstall first (command >pip uninstall torch) 
 
 > pip install torch===1.5.1 torchvision===0.6.1 -f https://download.pytorch.org/whl/torch_stable.html
 
