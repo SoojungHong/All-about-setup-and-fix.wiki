@@ -7,7 +7,7 @@ https://pytorch.org/get-started/locally/
 
 or execute this command
 
-pip3 install http://download.pytorch.org/whl/cpu/torch-0.4.0-cp36-cp36m-win_amd64.whl 
+> pip3 install http://download.pytorch.org/whl/cpu/torch-0.4.0-cp36-cp36m-win_amd64.whl 
 
 
 
