@@ -1,6 +1,10 @@
+********************
+error situation : Your code has 'import torch' but 'pip install torch' doesn't work with following error. 
+
 when you install torch with 'pip install torch' and you have following error 
 (error) 
  ModuleNotFoundError: No module named 'tools.nnwrap'
+********************
 
 (solution)
 maybe you need to uninstall torch first. 
