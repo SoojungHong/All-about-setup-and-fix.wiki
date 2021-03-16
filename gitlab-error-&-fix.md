@@ -22,3 +22,7 @@ Clean way which I found useful
 > git revert --no-commit HEAD~3..
 
 This command reverts last 3 commits with only one commit.
+
+
+### 4. How to undo the latest commit 
+> git reset HEAD~
