@@ -5,10 +5,15 @@ How to check python configuration?
 https://stackoverflow.com/questions/647515/how-can-i-find-where-python-is-installed-on-windows
 
 >>> import sys
+
 >>> sys.executable
+
 'C:\\Python26\\python.exe'
+
 >>> sys.platform
+
 'win32'
+
 >>>
 
 
