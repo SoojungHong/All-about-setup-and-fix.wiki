@@ -1,11 +1,13 @@
-pip install torch : <- this way doesn't work. 
+### pip install torch : <- this way doesn't work. 
 
-Visit https://pytorch.org/get-started/locally/
+1. Visit https://pytorch.org/get-started/locally/
+
+2. do following command 
 
 pip install torch==1.8.1+cpu torchvision==0.9.1+cpu torchaudio===0.8.1 -f https://download.pytorch.org/whl/torch_stable.html
 
 
-
+### Other way
 If 'pip install torch' doesn't work or give any errors. Then please follow the command in this page. 
 And example command is like this from this page.
 
