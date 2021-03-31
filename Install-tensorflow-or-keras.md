@@ -1,10 +1,8 @@
 ## One way to install tensorflow 
 
-> python3 -m pip install --upgrade https://storage.googleapis.com/tensorflow/mac/cpu/tensorflow-1.12.0-py3-none-any.whl
+For python 3.9 
 
-or 
-
-> pip install --upgrade https://storage.googleapis.com/tensorflow/windows/cpu/tensorflow-0.12.0rc0-cp35-cp35m-win_amd64.whl
+> python -m pip install --upgrade https://storage.googleapis.com/tensorflow/mac/cpu/tensorflow-1.12.0-py3-none-any.whl
 
 
 ## When Keras and Tensorflow version don't match, you might need to downgrade keras version
