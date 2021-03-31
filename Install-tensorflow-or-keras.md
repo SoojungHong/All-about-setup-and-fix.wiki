@@ -9,3 +9,6 @@ or
 
 ## When Keras and Tensorflow version don't match, you might need to downgrade keras version
 > pip install keras==2.3.1
+
+## when simple install (with pip install keras) doesn't work, do follow or maybe specify the version as well
+> python -m pip install keras==2.3.1 
