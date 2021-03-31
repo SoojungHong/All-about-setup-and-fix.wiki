@@ -12,3 +12,8 @@ or
 
 ## when simple install (with pip install keras) doesn't work, do follow or maybe specify the version as well
 > python -m pip install keras==2.3.1 
+
+
+
+## launch tensorboard 
+>  python -m tensorboard.main --logdir=<path to log file> --port=6006
