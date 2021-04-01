@@ -1,4 +1,6 @@
-It is super annoying when python, tensorflow and pytorch are not compatible. 
+It is super annoying when installing tensorflow throw many errors. 
+The reason is that the version of python, tensorflow and pytorch should be compatible. 
+And often 'pip install xxx' or selecting + button from PyCharm don't work. So, you need to use specific version's URL. 
 
 1. current python is 3.6.2 
 
