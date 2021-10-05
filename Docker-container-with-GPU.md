@@ -8,3 +8,6 @@ https://towardsdatascience.com/how-to-properly-use-the-gpu-within-a-docker-conta
 
 ## Nvidia Container catalog (matching with PyTorch)
 https://ngc.nvidia.com/catalog/containers/nvidia:pytorch/tags
+
+## Build and run your machine learning model with Docker container
+https://towardsdatascience.com/build-and-run-a-docker-container-for-your-machine-learning-model-60209c2d7a7f
