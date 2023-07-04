@@ -1,10 +1,12 @@
-https://askubuntu.com/questions/1288124/how-to-remove-conflicting-nvidia-packages-and-unmet-dependencies
+1. Check this site 
 
 https://askubuntu.com/questions/1288124/how-to-remove-conflicting-nvidia-packages-and-unmet-dependencies
 
+2. 
 
 https://pypi.org/project/mpi4py/
 
+in this page, it specify how to install python3-mpi4py
 
 On Ubuntu Linux and Debian Linux systems, binary packages are available for installation using the system package manager:
 
