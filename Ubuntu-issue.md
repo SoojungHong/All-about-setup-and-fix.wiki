@@ -1,5 +1,7 @@
 ### When the display resolution changes
 
+우분투가 갑자기 큰 레졸루션으로 바뀌고 컴퓨터가 다운 되는 문제를 해결하려면. 
+
 normal display distribution is 1920 x 1080 and it becomes smaller resolution
 
 The reason was because of installing ubuntu update, it affected to graphics driver (i.e. NVIDIA driver) 
