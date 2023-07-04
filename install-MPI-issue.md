@@ -1,1 +1,1 @@
-https://unix.stackexchange.com/questions/734244/nvidia-driver-dependency-issues-for-ubuntu-18-04
+https://askubuntu.com/questions/1288124/how-to-remove-conflicting-nvidia-packages-and-unmet-dependencies
