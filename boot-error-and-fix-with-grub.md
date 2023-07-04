@@ -1,0 +1,1 @@
+https://linuxhint.com/grub_rescue_ubuntu/
