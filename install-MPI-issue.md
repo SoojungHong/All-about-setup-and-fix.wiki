@@ -1,0 +1,1 @@
+https://unix.stackexchange.com/questions/734244/nvidia-driver-dependency-issues-for-ubuntu-18-04
